@@ -1,1 +1,1 @@
-Image
+![](blob:https://web.whatsapp.com/7eb61b08-26cc-4443-8f10-b498f96e06df)
